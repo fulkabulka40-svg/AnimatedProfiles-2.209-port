@@ -3,19 +3,48 @@
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
-		"ios": "2.2091",
-		"mac": "2.2091"
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"version": "v3.1.0",
 	"id": "thesillydoggo.animatedprofiles",
 	"name": "Animated Profile Icons",
 	"developer": "TheSillyDoggo",
-	"description": "Animates the spider and robot icons in the UI",
-	"tags": [
-        "interface"
-    ],
+	"description": "Animates the spider and robot on your profile and comments",
 	"dependencies": {
-		"geode.node-ids": ">=v1.13.1",
+		"geode.node-ids": ">=v1.24.0",
 		"alphalaneous.alphas_geode_utils": ">=v1.2.4"
- 	}
+	},
+	"settings": {
+		"profile": {
+			"name": "Animate Profile",
+			"description": "Animates the icons on player profiles",
+			"type": "bool",
+			"default": true
+		},
+		"comments": {
+			"name": "Animate Comments",
+			"description": "Animates the icons in comment sections",
+			"type": "bool",
+			"default": true
+		},
+		"garage": {
+			"name": "Animate Garage",
+			"description": "Animates the icons in the icon kit / garage",
+			"type": "bool",
+			"default": true
+		},
+		"scores": {
+			"name": "Animate Leaderboards",
+			"description": "Animates the icons on leaderboards",
+			"type": "bool",
+			"default": true
+		},
+		"popups": {
+			"name": "Animate Item Popups",
+			"description": "Animates the icons in unlock / item info popups",
+			"type": "bool",
+			"default": true
+		}
+	}
 }
