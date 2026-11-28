@@ -1,0 +1,21 @@
+{
+	"geode": "5.5.3",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081",
+		"mac": "2.2081"
+	},
+	"version": "v3.1.0",
+	"id": "thesillydoggo.animatedprofiles",
+	"name": "Animated Profile Icons",
+	"developer": "TheSillyDoggo",
+	"description": "Animates the spider and robot icons in the UI",
+	"tags": [
+        "interface"
+    ],
+	"dependencies": {
+		"geode.node-ids": ">=v1.13.1",
+		"alphalaneous.alphas_geode_utils": ">=v1.2.4"
+ 	}
+}
